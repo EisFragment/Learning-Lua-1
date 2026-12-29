@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# LÖVE builds
+*.love
+*.app
+*.exe
+
+# Zed local workspace settings (optional, remove if you want to share tasks)
+.zed/
